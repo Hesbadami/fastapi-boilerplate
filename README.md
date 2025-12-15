@@ -1,0 +1,1 @@
+This boilerplate provides a basic FastAPI server with MySQL connectivity.
